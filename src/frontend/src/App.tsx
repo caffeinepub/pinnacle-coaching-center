@@ -679,7 +679,11 @@ export default function App() {
                     <div className="text-white font-semibold">
                       Pinnacle Coaching Center
                       <br />
-                      [Your City, State]
+                      370/754, Kalyani Nagar Rd, nearby Sai Temple Lane,
+                      <br />
+                      Kalyani Nagar, Rajendra Nagar,
+                      <br />
+                      Cuttack, Odisha 753013
                     </div>
                   </div>
                 </div>
